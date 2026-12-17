@@ -496,7 +496,7 @@
 
   <script>
     const DEFAULT_TRACKS = [
-      { title: "WAVY", artist: "KARAN AUJLA", file: "../music/WAVY.mp3", duration: "02:40", color: "#0284c7" },
+      { title: "Late Night Code Lo-Fi", artist: "Apratim Mix", file: "../music/late-night-code.mp3", duration: "03:24", color: "#0284c7" },
       { title: "Synthwave Debug", artist: "Apratim Mix", file: "../music/synthwave-debug.mp3", duration: "02:58", color: "#7c3aed" },
       { title: "Midnight Deploy", artist: "Apratim Mix", file: "../music/midnight-deploy.mp3", duration: "04:12", color: "#0d9488" },
       { title: "Neon Terminal Chill", artist: "Apratim Mix", file: "../music/neon-terminal-chill.mp3", duration: "03:45", color: "#2563eb" },
@@ -698,7 +698,7 @@
     async function init() {
       audio.volume = Number(volSlider.value);
       try {
-        const res = await fetch("../music/tracks.json");
+        const res = await fetch(`../music/tracks.json?v=${Date.now()}`, { cache: "no-store" });
         if (res.ok) {
           const data = await res.json();
           if (Array.isArray(data.tracks) && data.tracks.length) {
