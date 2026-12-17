@@ -34,7 +34,7 @@
 <br/>
 
 <!-- ========================= 2. SYSTEM PROFILE / ABOUT ME ========================= -->
-ABOUT ME
+## `01 //` System Profile (`neofetch`)
 
 <div align="center">
   <img
