@@ -1,10 +1,10 @@
 {
   "board": [
+    "X",
     "",
     "",
     "",
-    "",
-    "",
+    "O",
     "",
     "",
     "",
@@ -18,5 +18,5 @@
     "draws": 0
   },
   "last_player": "Fishy-Arko",
-  "last_move": "Board reset"
+  "last_move": "X \u2192 A1, AI O \u2192 B2"
 }

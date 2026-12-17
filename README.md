@@ -100,16 +100,16 @@
 
 <!-- TTT-START -->
 <div align="center">
-  <p>🎮 **Your Turn (`X`)** · Last action: `Board reset` (`@Fishy-Arko`)</p>
+  <p>🎮 **Your Turn (`X`)** · Last action: `X → A1, AI O → B2` (`@Fishy-Arko`)</p>
   <table>
     <tr>
-      <td align="center"><a href="https://github.com/Fishy-Arko/Fishy-Arko/issues/new?title=ttt%3Amove%3A0&body=Just+click+%22Submit+new+issue%22+to+place+your+X+at+A1."><img src="./assets/game/cell-0.svg" alt="Play X at A1" width="76" /></a></td>
+      <td align="center"><img src="./assets/game/x.svg" alt="X at A1" width="76" /></td>
       <td align="center"><a href="https://github.com/Fishy-Arko/Fishy-Arko/issues/new?title=ttt%3Amove%3A1&body=Just+click+%22Submit+new+issue%22+to+place+your+X+at+B1."><img src="./assets/game/cell-1.svg" alt="Play X at B1" width="76" /></a></td>
       <td align="center"><a href="https://github.com/Fishy-Arko/Fishy-Arko/issues/new?title=ttt%3Amove%3A2&body=Just+click+%22Submit+new+issue%22+to+place+your+X+at+C1."><img src="./assets/game/cell-2.svg" alt="Play X at C1" width="76" /></a></td>
     </tr>
     <tr>
       <td align="center"><a href="https://github.com/Fishy-Arko/Fishy-Arko/issues/new?title=ttt%3Amove%3A3&body=Just+click+%22Submit+new+issue%22+to+place+your+X+at+A2."><img src="./assets/game/cell-3.svg" alt="Play X at A2" width="76" /></a></td>
-      <td align="center"><a href="https://github.com/Fishy-Arko/Fishy-Arko/issues/new?title=ttt%3Amove%3A4&body=Just+click+%22Submit+new+issue%22+to+place+your+X+at+B2."><img src="./assets/game/cell-4.svg" alt="Play X at B2" width="76" /></a></td>
+      <td align="center"><img src="./assets/game/o.svg" alt="O at B2" width="76" /></td>
       <td align="center"><a href="https://github.com/Fishy-Arko/Fishy-Arko/issues/new?title=ttt%3Amove%3A5&body=Just+click+%22Submit+new+issue%22+to+place+your+X+at+C2."><img src="./assets/game/cell-5.svg" alt="Play X at C2" width="76" /></a></td>
     </tr>
     <tr>
