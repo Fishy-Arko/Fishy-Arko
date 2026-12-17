@@ -1,0 +1,36 @@
+name: Sync Cassette Deck SVG
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "music/tracks.json"
+      - "music/**"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Regenerate cassette SVG from tracks.json
+        run: python .github/scripts/sync_cassette.py
+
+      - name: Commit updated cassette SVG
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/cassette-player.svg
+          git commit -m "chore(music): sync cassette SVG from tracks.json [skip ci]" || exit 0
+          git push
