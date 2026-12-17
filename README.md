@@ -34,7 +34,7 @@
 <br/>
 
 <!-- ========================= 2. SYSTEM PROFILE / ABOUT ME ========================= -->
-## `01 //` System Profile (`neofetch`)
+ABOUT ME
 
 <div align="center">
   <img
@@ -424,8 +424,8 @@ $ tail -f ~/roadmap/learning.log
   />
 
 </div>
-#   F i s h y - A r k o 
- 
- #   F i s h y - A r k o 
- 
- 
+#� �F�i�s�h�y�-�A�r�k�o�
+�
+�#� �F�i�s�h�y�-�A�r�k�o�
+�
+�
