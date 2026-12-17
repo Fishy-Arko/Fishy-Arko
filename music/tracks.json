@@ -1,39 +1,36 @@
-{
-  "tracks": [
-    {
-      "title": "WAVY",
-      "artist": "KARAN AUJLA",
-      "file": "../music/WAVY.mp3",
-      "duration": "02:40",
-      "color": "#0284c7"
-    },
-    {
-      "title": "Synthwave Debug",
-      "artist": "Apratim Mix",
-      "file": "../music/synthwave-debug.mp3",
-      "duration": "02:58",
-      "color": "#7c3aed"
-    },
-    {
-      "title": "Midnight Deploy",
-      "artist": "Apratim Mix",
-      "file": "../music/midnight-deploy.mp3",
-      "duration": "04:12",
-      "color": "#0d9488"
-    },
-    {
-      "title": "Neon Terminal Chill",
-      "artist": "Apratim Mix",
-      "file": "../music/neon-terminal-chill.mp3",
-      "duration": "03:45",
-      "color": "#2563eb"
-    },
-    {
-      "title": "Coffee & APIs",
-      "artist": "Apratim Mix",
-      "file": "../music/coffee-and-apis.mp3",
-      "duration": "02:47",
-      "color": "#d97706"
-    }
-  ]
-}
+name: Sync Cassette Deck SVG
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "music/tracks.json"
+      - "music/**"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Regenerate cassette SVG from tracks.json
+        run: python .github/scripts/sync_cassette.py
+
+      - name: Commit updated cassette SVG
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/cassette-player.svg
+          git commit -m "chore(music): sync cassette SVG from tracks.json [skip ci]" || exit 0
+          git push
