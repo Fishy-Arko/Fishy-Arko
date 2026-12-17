@@ -1,0 +1,12 @@
+{
+  "board": ["", "", "", "", "", "", "", "", ""],
+  "status": "active",
+  "winner": null,
+  "scores": {
+    "player": 0,
+    "ai": 0,
+    "draws": 0
+  },
+  "last_player": "Ready for Challenger",
+  "last_move": "Click any empty tile below to place X"
+}
