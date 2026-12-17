@@ -100,7 +100,7 @@
 
 <!-- TTT-START -->
 <div align="center">
-  <p>🎮 <strong>Your Turn (<code>X</code>)</strong> · Last action: <code>Click any empty tile below to place X</code> (<code>@Ready for Challenger</code>)</p>
+  <p>🎮 **Your Turn (`X`)** · Last action: `Board reset` (`@Fishy-Arko`)</p>
   <table>
     <tr>
       <td align="center"><a href="https://github.com/Fishy-Arko/Fishy-Arko/issues/new?title=ttt%3Amove%3A0&body=Just+click+%22Submit+new+issue%22+to+place+your+X+at+A1."><img src="./assets/game/cell-0.svg" alt="Play X at A1" width="76" /></a></td>
@@ -424,6 +424,8 @@ $ tail -f ~/roadmap/learning.log
   />
 
 </div>
-#   F i s h y - A r k o  
- #   F i s h y - A r k o  
+#   F i s h y - A r k o 
+ 
+ #   F i s h y - A r k o 
+ 
  
